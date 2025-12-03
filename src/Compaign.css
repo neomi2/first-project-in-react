@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  background-color: #fff;
+}
+
+/* עיצוב הקומפוננטה של הסיכום */
+.title {
+  color: rgb(242, 85, 19);
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* עיצוב של הכותרות */
+h2 {
+  text-align: center;
+  margin: 10px 0;
+}
+
+/* עיצוב התמונה */
+.img1 {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 90vh; /* מגבילה לגובה המסך */
+  object-fit: contain; /* שומרת על כל התמונה */
+  margin: 0 auto;
+}

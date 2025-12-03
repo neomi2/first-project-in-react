@@ -1,0 +1,15 @@
+.d {
+    /* background: linear-gradient(
+      to bottom,
+      white 0%,
+      white 40%,
+      rgb(255, 210, 180) 80%,
+      rgb(253, 186, 139) 100%
+    ); */
+    background-color:rgb(255 235 231 / 37%);
+    border: 3px solid #f25513;
+    margin: 20px 0px 0px 470px;
+    padding: 20px;
+    width: 600px;
+    border-radius: 15px;
+} 

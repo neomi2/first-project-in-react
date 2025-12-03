@@ -1,0 +1,40 @@
+.bar {
+  display: flex;
+  flex-direction: row;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(0, 0, 0);
+  margin: 0px 0px 0px 0px;
+  width: 1518px;
+
+
+  position: fixed;
+  top: 0;
+  height: 80px;
+  align-items: center;
+z-index: 1;
+}
+
+.toList {
+  display: flex;
+  margin: 0px 0px 0px 20px;
+  background-color:  #ff6f00;
+  color: rgb(255, 255, 255);
+  padding: 5px 20px 5px 20px; 
+  border-radius: 40px;
+}
+
+.toForm {
+  display: flex;
+  margin: 0px 150px 0px 40px;
+  color: rgb(255, 255, 255);
+  background-color: #ff6f00;
+  padding: 5px 20px 5px 20px;
+  border-radius: 40px;
+  
+}
+
+.navimg {
+  width: 120px;
+  height: 75px;
+  margin: 0px 80px 0px 600px;
+}

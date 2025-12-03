@@ -1,0 +1,9 @@
+body {
+  width: 1520px;
+  direction: rtl;
+}
+
+.page {
+  padding-top: 80px;
+  /* <-- מוסיף רווח מתחת לניו בר */
+}

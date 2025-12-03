@@ -1,0 +1,17 @@
+body{
+    background-color: #f8f8f8;
+}
+.DonateTitle{
+    margin: 0px 455px 0px 30px;
+}
+.titlesort{
+display: flex;
+flex-direction: row;
+}
+.FormControl{
+    margin: 0px 0px 0px 500px;
+
+} 
+h1{
+    font-size: 45px;
+}
